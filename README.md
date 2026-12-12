@@ -87,7 +87,7 @@ The project covers the **complete checkout journey end-to-end**: from selecting 
 ## 🎯 Skills Demonstrated
 
 - Test Case Design (Equivalence Partitioning, Boundary Value Analysis)
-- Manual Functional & Regression Testing
+- Manual Functional Testing
 - Security Testing Fundamentals (XSS, SQL Injection)
 - Defect Reporting & Severity Classification
 - End-to-End Checkout Flow Validation
